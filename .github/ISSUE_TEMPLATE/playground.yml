@@ -1,0 +1,32 @@
+name: A file doesn't run in the playground
+description: A file of this repository shows an error or warning it shouldn't, or doesn't load.
+title: "[Playground] "
+labels: ["playground"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      description: The file's path, for example episodes/rewriting/solution.lean.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lean version
+      description: The project shown at the top of the playground, for example "Latest Mathlib with Lean v4.38.0-rc2".
+    validations:
+      required: true
+  - type: textarea
+    id: messages
+    attributes:
+      label: What Lean shows
+      description: Copy the messages from the infoview (All Messages), with their line numbers.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: changed
+    attributes:
+      label: Did you change the file?
+      description: An assignment shows errors until it is done; say whether you edited it.

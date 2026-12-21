@@ -1,0 +1,35 @@
+name: Question about an episode or an assignment
+description: Ask about something in an episode or an assignment of the course.
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for the course. Questions about Lean beyond the course go to the Lean Zulip chat, channel #new members (episode 3.3 shows how).
+  - type: input
+    id: episode
+    attributes:
+      label: Episode
+      description: The episode's code and title, for example "1.2 Your first proof by induction".
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The time in the video, or the file and line.
+      placeholder: "3:15, or episodes/induction/assignment.lean line 12"
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What you tried, what Lean shows, and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Your Lean code (optional)
+      description: Paste the part of the file you are asking about.
+      render: lean4

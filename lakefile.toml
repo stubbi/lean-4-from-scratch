@@ -1,0 +1,9 @@
+# The course's Lean files, with Mathlib for the files that import it.
+# Lean and Mathlib are pinned to the Lean version the playground (live.lean-lang.org) ran when the files were
+# last checked, and Mathlib's release tag for it. The playground follows Mathlib's master branch.
+name = "lean_4_from_scratch"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.38.0-rc2"

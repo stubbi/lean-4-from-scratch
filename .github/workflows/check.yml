@@ -1,0 +1,33 @@
+name: Check the Lean files
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Run every Lean file and compare its messages
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+
+      # Installs elan and the toolchain in lean-toolchain, and fetches Mathlib's compiled files.
+      # Nothing to build: the files are checked one by one in the next step.
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: false
+          use-mathlib-cache: true
+
+      - name: Run every Lean file and compare its messages
+        run: python3 .github/scripts/check_files.py

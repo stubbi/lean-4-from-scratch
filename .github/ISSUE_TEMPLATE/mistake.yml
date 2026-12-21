@@ -1,0 +1,29 @@
+name: Mistake in a video or a file
+description: Something said, shown or written in the course is wrong.
+title: "[Mistake] "
+labels: ["mistake"]
+body:
+  - type: input
+    id: episode
+    attributes:
+      label: Episode or file
+      description: The episode's code and title, or the file's path.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The time in the video, or the line in the file.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What would be right, if you know

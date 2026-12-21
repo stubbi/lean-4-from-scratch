@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these course materials, please cite them as below."
+title: "Lean 4 from Scratch"
+type: software
+abstract: "A free video course on the Lean 4 proof assistant for beginners: every episode's assignment and solution, practice sets, tactic sheets and starter projects, as Lean files that open in the Lean playground."
+authors:
+  - family-names: Stubbemann
+    given-names: Jannes
+repository-code: "https://github.com/stubbi/lean-4-from-scratch"
+license-url: "https://github.com/stubbi/lean-4-from-scratch/blob/main/LICENSE"
+keywords:
+  - Lean 4
+  - proof assistant
+  - theorem proving
+  - Mathlib
+  - formal verification
+  - course

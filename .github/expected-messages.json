@@ -1,0 +1,1751 @@
+{
+ "_about": "Errors and warnings each Lean file gives, by line, as the Lean playground showed them when the files were generated (public_repo.py --expect). .github/scripts/check_files.py compares `lake env lean` with these.",
+ "files": {
+  "episodes/install/assignment.lean": {
+   "sha": "95d81f85e1fc3ca4",
+   "messages": []
+  },
+  "episodes/install/solution.lean": {
+   "sha": "3df306b68e78dc29",
+   "messages": []
+  },
+  "episodes/editor/assignment.lean": {
+   "sha": "53f449e09a750ecb",
+   "messages": [
+    [
+     "error",
+     11
+    ],
+    [
+     "error",
+     12
+    ],
+    [
+     "error",
+     20
+    ],
+    [
+     "warning",
+     15
+    ],
+    [
+     "warning",
+     24
+    ],
+    [
+     "warning",
+     27
+    ],
+    [
+     "warning",
+     31
+    ]
+   ],
+   "why": "a file to repair: its errors are the exercise"
+  },
+  "episodes/editor/solution.lean": {
+   "sha": "fbb8012c355ac58e",
+   "messages": []
+  },
+  "episodes/what-lean-checks/assignment.lean": {
+   "sha": "9582f3b912e3926a",
+   "messages": [
+    [
+     "warning",
+     23
+    ],
+    [
+     "warning",
+     33
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/what-lean-checks/solution.lean": {
+   "sha": "e6f844c91167b421",
+   "messages": []
+  },
+  "episodes/rewriting/assignment.lean": {
+   "sha": "2bec1c54fe676009",
+   "messages": [
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     15
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     23
+    ],
+    [
+     "warning",
+     27
+    ],
+    [
+     "warning",
+     32
+    ],
+    [
+     "warning",
+     35
+    ],
+    [
+     "warning",
+     40
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/rewriting/solution.lean": {
+   "sha": "c32400a34fa9ae7b",
+   "messages": []
+  },
+  "episodes/induction/assignment.lean": {
+   "sha": "3baba9d0a44bf9e0",
+   "messages": [
+    [
+     "warning",
+     11
+    ],
+    [
+     "warning",
+     14
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     29
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/induction/solution.lean": {
+   "sha": "cd85731e2c58c454",
+   "messages": []
+  },
+  "episodes/add-comm/assignment.lean": {
+   "sha": "42846d4224cf4b2b",
+   "messages": [
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     17
+    ],
+    [
+     "warning",
+     20
+    ],
+    [
+     "warning",
+     25
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/add-comm/solution.lean": {
+   "sha": "df8f31a31d0e2716",
+   "messages": []
+  },
+  "episodes/calc/assignment.lean": {
+   "sha": "52900db67a133bd0",
+   "messages": [
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     17
+    ],
+    [
+     "warning",
+     20
+    ],
+    [
+     "warning",
+     25
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/calc/solution.lean": {
+   "sha": "aaa95dd573ef7526",
+   "messages": []
+  },
+  "episodes/compute/assignment.lean": {
+   "sha": "7283ce04bed1d145",
+   "messages": [
+    [
+     "warning",
+     11
+    ],
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     15
+    ],
+    [
+     "warning",
+     17
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     21
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     27
+    ],
+    [
+     "warning",
+     31
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/compute/solution.lean": {
+   "sha": "4a6a58103c107dbb",
+   "messages": []
+  },
+  "episodes/implication/assignment.lean": {
+   "sha": "bf6b8d809b499802",
+   "messages": [
+    [
+     "warning",
+     9
+    ],
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     16
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     24
+    ],
+    [
+     "warning",
+     28
+    ],
+    [
+     "warning",
+     33
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/implication/solution.lean": {
+   "sha": "b74979ab1e32e767",
+   "messages": []
+  },
+  "episodes/and-or/assignment.lean": {
+   "sha": "f155d23b34a64c04",
+   "messages": [
+    [
+     "warning",
+     9
+    ],
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     18
+    ],
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     27
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/and-or/solution.lean": {
+   "sha": "f8e2822107e5b83c",
+   "messages": []
+  },
+  "episodes/contradiction/assignment.lean": {
+   "sha": "79a669d81743beab",
+   "messages": [
+    [
+     "warning",
+     8
+    ],
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     17
+    ],
+    [
+     "warning",
+     21
+    ],
+    [
+     "warning",
+     26
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/contradiction/solution.lean": {
+   "sha": "4929bde57f11edeb",
+   "messages": []
+  },
+  "episodes/exists/assignment.lean": {
+   "sha": "583cf90931915dee",
+   "messages": [
+    [
+     "warning",
+     10
+    ],
+    [
+     "warning",
+     15
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     24
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/exists/solution.lean": {
+   "sha": "751388da7adef827",
+   "messages": []
+  },
+  "episodes/cases/assignment.lean": {
+   "sha": "30eb78d4472d30ca",
+   "messages": [
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     20
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     31
+    ],
+    [
+     "warning",
+     35
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/cases/solution.lean": {
+   "sha": "eb72383832c7bca8",
+   "messages": []
+  },
+  "episodes/finding-lemmas/assignment.lean": {
+   "sha": "cd2d1e8b72e15c25",
+   "messages": [
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     16
+    ],
+    [
+     "warning",
+     20
+    ],
+    [
+     "warning",
+     23
+    ],
+    [
+     "warning",
+     26
+    ],
+    [
+     "warning",
+     31
+    ],
+    [
+     "warning",
+     34
+    ],
+    [
+     "warning",
+     38
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/finding-lemmas/solution.lean": {
+   "sha": "9c703cb05ce5c63f",
+   "messages": []
+  },
+  "episodes/error-messages/assignment.lean": {
+   "sha": "f6c80be66cfc2c25",
+   "messages": [
+    [
+     "error",
+     10
+    ],
+    [
+     "error",
+     11
+    ],
+    [
+     "error",
+     14
+    ],
+    [
+     "error",
+     17
+    ],
+    [
+     "error",
+     23
+    ],
+    [
+     "error",
+     27
+    ],
+    [
+     "error",
+     31
+    ],
+    [
+     "error",
+     35
+    ],
+    [
+     "error",
+     36
+    ],
+    [
+     "error",
+     37
+    ],
+    [
+     "error",
+     40
+    ],
+    [
+     "error",
+     42
+    ]
+   ],
+   "why": "a file to repair: its errors are the exercise"
+  },
+  "episodes/error-messages/solution.lean": {
+   "sha": "b740b535a0ff06ef",
+   "messages": []
+  },
+  "episodes/getting-help/assignment.lean": {
+   "sha": "c020652cd32cbb11",
+   "messages": [
+    [
+     "error",
+     22
+    ],
+    [
+     "warning",
+     26
+    ],
+    [
+     "warning",
+     29
+    ]
+   ],
+   "why": "a file to repair: its errors are the exercise"
+  },
+  "episodes/getting-help/solution.lean": {
+   "sha": "cfcfd5501a4d9615",
+   "messages": []
+  },
+  "episodes/statements/assignment.lean": {
+   "sha": "a570241f9a9c40c8",
+   "messages": [
+    [
+     "warning",
+     38
+    ],
+    [
+     "warning",
+     43
+    ],
+    [
+     "warning",
+     47
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/statements/solution.lean": {
+   "sha": "ff5cac60c66f3f86",
+   "messages": []
+  },
+  "episodes/axioms/assignment.lean": {
+   "sha": "50230e9b03e8057d",
+   "messages": [
+    [
+     "warning",
+     11
+    ],
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     26
+    ],
+    [
+     "warning",
+     31
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/axioms/solution.lean": {
+   "sha": "ddf318366cc7ced7",
+   "messages": []
+  },
+  "episodes/traps/assignment.lean": {
+   "sha": "5d8d56c0dbcca270",
+   "messages": [
+    [
+     "warning",
+     21
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     30
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/traps/solution.lean": {
+   "sha": "55c5b4932e8cc0e4",
+   "messages": []
+  },
+  "episodes/checking-proofs/assignment.lean": {
+   "sha": "928b97639cc62df8",
+   "messages": [
+    [
+     "warning",
+     24
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/checking-proofs/solution.lean": {
+   "sha": "c850385ef3ba7322",
+   "messages": []
+  },
+  "episodes/mathlib-project/assignment.lean": {
+   "sha": "4c6100e0e3b95da0",
+   "messages": [
+    [
+     "warning",
+     21
+    ],
+    [
+     "warning",
+     24
+    ],
+    [
+     "warning",
+     30
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/mathlib-project/solution.lean": {
+   "sha": "2688ba4cb993a853",
+   "messages": []
+  },
+  "episodes/sqrt-two/assignment.lean": {
+   "sha": "52259c0aea0837a2",
+   "messages": [
+    [
+     "warning",
+     14
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     28
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/sqrt-two/solution.lean": {
+   "sha": "f407c97adba7aefe",
+   "messages": []
+  },
+  "episodes/your-own-code/assignment.lean": {
+   "sha": "ab65babf76d2490f",
+   "messages": [
+    [
+     "warning",
+     15
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     28
+    ],
+    [
+     "warning",
+     36
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/your-own-code/solution.lean": {
+   "sha": "79da985ebd0a5800",
+   "messages": []
+  },
+  "episodes/riemann-check/assignment.lean": {
+   "sha": "25c4c71016328b52",
+   "messages": [
+    [
+     "warning",
+     20
+    ],
+    [
+     "warning",
+     27
+    ],
+    [
+     "warning",
+     32
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/riemann-check/solution.lean": {
+   "sha": "5bd8995294c0d8cc",
+   "messages": []
+  },
+  "episodes/final-project/assignment.lean": {
+   "sha": "7fa222af2fe4248c",
+   "messages": [
+    [
+     "warning",
+     18
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/final-project/solution.lean": {
+   "sha": "31f44d9fffdda503",
+   "messages": [
+    [
+     "warning",
+     3
+    ],
+    [
+     "warning",
+     8
+    ]
+   ],
+   "why": "planned sorries: the outline of a project"
+  },
+  "episodes/sorry-placeholders/assignment.lean": {
+   "sha": "b7f20e950ce22517",
+   "messages": [
+    [
+     "warning",
+     16
+    ],
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     29
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/sorry-placeholders/solution.lean": {
+   "sha": "c5a9efd070f2016f",
+   "messages": []
+  },
+  "episodes/ai-assistant/assignment.lean": {
+   "sha": "a86e7c5a3c6810f9",
+   "messages": [
+    [
+     "error",
+     19
+    ],
+    [
+     "error",
+     25
+    ],
+    [
+     "error",
+     26
+    ],
+    [
+     "error",
+     28
+    ],
+    [
+     "error",
+     44
+    ]
+   ],
+   "why": "a file to repair: its errors are the exercise"
+  },
+  "episodes/ai-assistant/solution.lean": {
+   "sha": "18f383a189b5a66d",
+   "messages": []
+  },
+  "episodes/three-checks/assignment.lean": {
+   "sha": "ba1c3c9c9894d6dc",
+   "messages": [
+    [
+     "warning",
+     11
+    ],
+    [
+     "warning",
+     24
+    ],
+    [
+     "warning",
+     30
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/three-checks/solution.lean": {
+   "sha": "7b6a91ec2bd4dd43",
+   "messages": []
+  },
+  "episodes/sets-and-functions/assignment.lean": {
+   "sha": "19158678a3046139",
+   "messages": [
+    [
+     "warning",
+     14
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     29
+    ],
+    [
+     "warning",
+     34
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/sets-and-functions/solution.lean": {
+   "sha": "3e88f1eb469f4625",
+   "messages": []
+  },
+  "episodes/casts/assignment.lean": {
+   "sha": "2f447ff8d32a93ee",
+   "messages": [
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     18
+    ],
+    [
+     "warning",
+     21
+    ],
+    [
+     "warning",
+     25
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/casts/solution.lean": {
+   "sha": "c947ecbe1bce6531",
+   "messages": []
+  },
+  "episodes/inequalities/assignment.lean": {
+   "sha": "a8be60eb47bc6afd",
+   "messages": [
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     16
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     28
+    ],
+    [
+     "warning",
+     32
+    ],
+    [
+     "warning",
+     35
+    ],
+    [
+     "warning",
+     39
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/inequalities/solution.lean": {
+   "sha": "8ca64136d945ec43",
+   "messages": []
+  },
+  "episodes/primes/assignment.lean": {
+   "sha": "f6a0a42f746dff85",
+   "messages": [
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     24
+    ],
+    [
+     "warning",
+     28
+    ],
+    [
+     "warning",
+     32
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/primes/solution.lean": {
+   "sha": "dbb976e069e347de",
+   "messages": []
+  },
+  "episodes/groups/assignment.lean": {
+   "sha": "4e200f4bf884b41c",
+   "messages": [
+    [
+     "warning",
+     15
+    ],
+    [
+     "warning",
+     23
+    ],
+    [
+     "warning",
+     26
+    ],
+    [
+     "warning",
+     30
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/groups/solution.lean": {
+   "sha": "6fd2a8bc5e5e26be",
+   "messages": []
+  },
+  "episodes/limits/assignment.lean": {
+   "sha": "cd6caf1a55414fa8",
+   "messages": [
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     16
+    ],
+    [
+     "warning",
+     21
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     30
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/limits/solution.lean": {
+   "sha": "924027535a095df0",
+   "messages": []
+  },
+  "episodes/automation/assignment.lean": {
+   "sha": "27d1892feda0aaca",
+   "messages": [
+    [
+     "warning",
+     15
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     24
+    ],
+    [
+     "warning",
+     27
+    ],
+    [
+     "warning",
+     32
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/automation/solution.lean": {
+   "sha": "3684f2da274f065e",
+   "messages": []
+  },
+  "episodes/contributing/assignment.lean": {
+   "sha": "57b5d75cac44be48",
+   "messages": [
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     30
+    ],
+    [
+     "warning",
+     33
+    ],
+    [
+     "warning",
+     38
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/contributing/solution.lean": {
+   "sha": "bfc6b9b2d6e1d65a",
+   "messages": []
+  },
+  "episodes/definitions-eval/assignment.lean": {
+   "sha": "f6a5643757b42ce8",
+   "messages": [
+    [
+     "error",
+     13
+    ],
+    [
+     "error",
+     14
+    ],
+    [
+     "error",
+     15
+    ],
+    [
+     "error",
+     20
+    ],
+    [
+     "error",
+     23
+    ],
+    [
+     "error",
+     28
+    ],
+    [
+     "error",
+     29
+    ],
+    [
+     "warning",
+     10
+    ],
+    [
+     "warning",
+     11
+    ],
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     27
+    ]
+   ],
+   "why": "a file to repair: its errors are the exercise"
+  },
+  "episodes/definitions-eval/solution.lean": {
+   "sha": "1c13235023224776",
+   "messages": []
+  },
+  "episodes/recursion-lists/assignment.lean": {
+   "sha": "809016b0047a6942",
+   "messages": [
+    [
+     "error",
+     15
+    ],
+    [
+     "error",
+     16
+    ],
+    [
+     "error",
+     17
+    ],
+    [
+     "error",
+     22
+    ],
+    [
+     "error",
+     25
+    ],
+    [
+     "error",
+     31
+    ],
+    [
+     "error",
+     32
+    ],
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     14
+    ],
+    [
+     "warning",
+     21
+    ],
+    [
+     "warning",
+     24
+    ],
+    [
+     "warning",
+     30
+    ]
+   ],
+   "why": "a file to repair: its errors are the exercise"
+  },
+  "episodes/recursion-lists/solution.lean": {
+   "sha": "1795083fd210640f",
+   "messages": []
+  },
+  "episodes/structures/assignment.lean": {
+   "sha": "d90700dcc68b5108",
+   "messages": [
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     31
+    ],
+    [
+     "warning",
+     40
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/structures/solution.lean": {
+   "sha": "eca75064b5f51336",
+   "messages": []
+  },
+  "episodes/termination/assignment.lean": {
+   "sha": "b32038b8734edaae",
+   "messages": [
+    [
+     "error",
+     11
+    ],
+    [
+     "error",
+     15
+    ],
+    [
+     "error",
+     21
+    ],
+    [
+     "error",
+     25
+    ],
+    [
+     "error",
+     31
+    ]
+   ],
+   "why": "a file to repair: its errors are the exercise"
+  },
+  "episodes/termination/solution.lean": {
+   "sha": "2860936fb882ae7d",
+   "messages": []
+  },
+  "episodes/verified-sort/assignment.lean": {
+   "sha": "e413cd1e6d60d106",
+   "messages": [
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     26
+    ],
+    [
+     "warning",
+     31
+    ],
+    [
+     "warning",
+     34
+    ],
+    [
+     "warning",
+     39
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/verified-sort/solution.lean": {
+   "sha": "5a5e60975af22903",
+   "messages": []
+  },
+  "episodes/tests-to-theorems/assignment.lean": {
+   "sha": "b8bb9749c342600e",
+   "messages": [
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     14
+    ],
+    [
+     "warning",
+     18
+    ],
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     24
+    ],
+    [
+     "warning",
+     25
+    ],
+    [
+     "warning",
+     33
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "episodes/tests-to-theorems/solution.lean": {
+   "sha": "1feab12dbcf41c85",
+   "messages": []
+  },
+  "practice/module-1-solution.lean": {
+   "sha": "5e92f92eef1d1079",
+   "messages": []
+  },
+  "practice/module-1.lean": {
+   "sha": "5335f7db66db2bce",
+   "messages": [
+    [
+     "error",
+     22
+    ],
+    [
+     "error",
+     23
+    ],
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     17
+    ],
+    [
+     "warning",
+     27
+    ],
+    [
+     "warning",
+     33
+    ],
+    [
+     "warning",
+     38
+    ],
+    [
+     "warning",
+     43
+    ],
+    [
+     "warning",
+     48
+    ],
+    [
+     "warning",
+     53
+    ],
+    [
+     "warning",
+     58
+    ],
+    [
+     "warning",
+     63
+    ],
+    [
+     "warning",
+     68
+    ]
+   ],
+   "why": "problems broken on purpose, as its header says"
+  },
+  "practice/module-2-solution.lean": {
+   "sha": "5c223e7e333f5401",
+   "messages": []
+  },
+  "practice/module-2.lean": {
+   "sha": "607d79f48425b29e",
+   "messages": [
+    [
+     "warning",
+     12
+    ],
+    [
+     "warning",
+     17
+    ],
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     27
+    ],
+    [
+     "warning",
+     32
+    ],
+    [
+     "warning",
+     40
+    ],
+    [
+     "warning",
+     45
+    ],
+    [
+     "warning",
+     50
+    ],
+    [
+     "warning",
+     55
+    ],
+    [
+     "warning",
+     60
+    ],
+    [
+     "warning",
+     65
+    ],
+    [
+     "warning",
+     70
+    ],
+    [
+     "warning",
+     75
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "practice/module-3-4-solution.lean": {
+   "sha": "362a211b2d150686",
+   "messages": []
+  },
+  "practice/module-3-4.lean": {
+   "sha": "472af57925ec3860",
+   "messages": [
+    [
+     "error",
+     36
+    ],
+    [
+     "error",
+     94
+    ],
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     18
+    ],
+    [
+     "warning",
+     29
+    ],
+    [
+     "warning",
+     41
+    ],
+    [
+     "warning",
+     49
+    ],
+    [
+     "warning",
+     55
+    ],
+    [
+     "warning",
+     60
+    ],
+    [
+     "warning",
+     68
+    ],
+    [
+     "warning",
+     73
+    ],
+    [
+     "warning",
+     79
+    ],
+    [
+     "warning",
+     84
+    ]
+   ],
+   "why": "problems broken on purpose, as its header says"
+  },
+  "practice/module-5-solution.lean": {
+   "sha": "9ca88e962b3b6616",
+   "messages": []
+  },
+  "practice/module-5.lean": {
+   "sha": "6f7fbf71ea5b4cbe",
+   "messages": [
+    [
+     "warning",
+     13
+    ],
+    [
+     "warning",
+     18
+    ],
+    [
+     "warning",
+     23
+    ],
+    [
+     "warning",
+     28
+    ],
+    [
+     "warning",
+     37
+    ],
+    [
+     "warning",
+     42
+    ],
+    [
+     "warning",
+     47
+    ],
+    [
+     "warning",
+     52
+    ],
+    [
+     "warning",
+     61
+    ],
+    [
+     "warning",
+     68
+    ],
+    [
+     "warning",
+     73
+    ],
+    [
+     "warning",
+     79
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "tactic-sheets/module-0.lean": {
+   "sha": "3dcae3011e98e426",
+   "messages": []
+  },
+  "tactic-sheets/module-1.lean": {
+   "sha": "f8addd1bfa0ad62f",
+   "messages": []
+  },
+  "tactic-sheets/module-2.lean": {
+   "sha": "5d3a745268c5fb35",
+   "messages": []
+  },
+  "tactic-sheets/module-3.lean": {
+   "sha": "8359bf1427ea158a",
+   "messages": []
+  },
+  "tactic-sheets/module-4.lean": {
+   "sha": "5eace8d6928f4f9c",
+   "messages": []
+  },
+  "tactic-sheets/module-5.lean": {
+   "sha": "d2d8ec435a7ab50e",
+   "messages": []
+  },
+  "tactic-sheets/module-C.lean": {
+   "sha": "1058bee6b9e1f2ed",
+   "messages": []
+  },
+  "tactic-sheets/module-M.lean": {
+   "sha": "824aa53206f63d6e",
+   "messages": []
+  },
+  "tactic-sheets/module-P.lean": {
+   "sha": "bc44a038b8cb74fb",
+   "messages": []
+  },
+  "projects/coins-4-5-solution.lean": {
+   "sha": "5163d8390390b883",
+   "messages": []
+  },
+  "projects/coins-4-5.lean": {
+   "sha": "c872ac1789f4b7c9",
+   "messages": [
+    [
+     "warning",
+     18
+    ],
+    [
+     "warning",
+     23
+    ],
+    [
+     "warning",
+     27
+    ],
+    [
+     "warning",
+     33
+    ],
+    [
+     "warning",
+     37
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "projects/even-odd-solution.lean": {
+   "sha": "1872228778e353d0",
+   "messages": []
+  },
+  "projects/even-odd.lean": {
+   "sha": "5c626c984f41c195",
+   "messages": [
+    [
+     "warning",
+     19
+    ],
+    [
+     "warning",
+     23
+    ],
+    [
+     "warning",
+     28
+    ],
+    [
+     "warning",
+     33
+    ],
+    [
+     "warning",
+     37
+    ],
+    [
+     "warning",
+     41
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "projects/fast-sum-solution.lean": {
+   "sha": "4ed90d7f2ce9e32d",
+   "messages": []
+  },
+  "projects/fast-sum.lean": {
+   "sha": "48126de9aff70126",
+   "messages": [
+    [
+     "warning",
+     29
+    ],
+    [
+     "warning",
+     32
+    ],
+    [
+     "warning",
+     37
+    ],
+    [
+     "warning",
+     42
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "projects/nicomachus-solution.lean": {
+   "sha": "edba539d024e620b",
+   "messages": []
+  },
+  "projects/nicomachus.lean": {
+   "sha": "3600cea61329bcf5",
+   "messages": [
+    [
+     "warning",
+     30
+    ],
+    [
+     "warning",
+     34
+    ],
+    [
+     "warning",
+     38
+    ],
+    [
+     "warning",
+     43
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "projects/reverse-solution.lean": {
+   "sha": "e19d1f9903a23c85",
+   "messages": []
+  },
+  "projects/reverse.lean": {
+   "sha": "4840bccb5ef84ee2",
+   "messages": [
+    [
+     "warning",
+     22
+    ],
+    [
+     "warning",
+     26
+    ],
+    [
+     "warning",
+     30
+    ],
+    [
+     "warning",
+     35
+    ],
+    [
+     "warning",
+     45
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "projects/review-solution.lean": {
+   "sha": "2e31445e907c2fc7",
+   "messages": []
+  },
+  "projects/review.lean": {
+   "sha": "b91cc16028985859",
+   "messages": [
+    [
+     "warning",
+     21
+    ],
+    [
+     "warning",
+     48
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  },
+  "projects/sums-solution.lean": {
+   "sha": "b6741bfd227d265f",
+   "messages": []
+  },
+  "projects/sums.lean": {
+   "sha": "673eef7dd2e9169a",
+   "messages": [
+    [
+     "warning",
+     26
+    ],
+    [
+     "warning",
+     30
+    ],
+    [
+     "warning",
+     39
+    ],
+    [
+     "warning",
+     48
+    ]
+   ],
+   "why": "exercise: only sorry warnings until it is done"
+  }
+ }
+}
