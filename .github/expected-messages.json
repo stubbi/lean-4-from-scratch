@@ -2,7 +2,7 @@
  "_about": "Errors and warnings each Lean file gives, by line, as the Lean playground showed them when the files were generated (public_repo.py --expect). .github/scripts/check_files.py compares `lake env lean` with these.",
  "files": {
   "episodes/install/assignment.lean": {
-   "sha": "95d81f85e1fc3ca4",
+   "sha": "c98addd3d4a0e559",
    "messages": []
   },
   "episodes/install/solution.lean": {
@@ -48,15 +48,15 @@
    "messages": []
   },
   "episodes/what-lean-checks/assignment.lean": {
-   "sha": "9582f3b912e3926a",
+   "sha": "1412a66f12a7c9f0",
    "messages": [
     [
      "warning",
-     23
+     22
     ],
     [
      "warning",
-     33
+     32
     ]
    ],
    "why": "exercise: only sorry warnings until it is done"
@@ -922,7 +922,7 @@
    "messages": []
   },
   "episodes/groups/assignment.lean": {
-   "sha": "4e200f4bf884b41c",
+   "sha": "4ffb1c0ca619d187",
    "messages": [
     [
      "warning",

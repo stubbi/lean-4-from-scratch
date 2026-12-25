@@ -1,5 +1,4 @@
--- Lean 4 from Scratch, episode 0.3: What Lean checks, and what it
--- doesn't
+-- Lean 4 from Scratch, episode 0.3: What Lean checks in a proof
 -- Your turn: Lean accepts the three theorems d, e and f. In one of
 -- them, the assumption h can never hold. Find it, then check your
 -- pick below.

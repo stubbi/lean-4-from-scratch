@@ -1,4 +1,4 @@
--- Lean 4 from Scratch, episode M.5: Algebraic structures
+-- Lean 4 from Scratch, episode M.5: Groups and rings
 -- Your turn: Prove that you can cancel on the right, from the group
 -- rules alone: y * x = z * x gives y = z. Then prove the two practice
 -- items the same way.
