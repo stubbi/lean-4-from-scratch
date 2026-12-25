@@ -20,6 +20,10 @@ Maths students, programmers, people who want to check AI-written proofs, and tea
 
 Each episode teaches one idea, and from episode 0.1 on each one ends with an assignment. Click **open in the playground**: the file loads from this repository into live.lean-lang.org, Lean checks it as you type, and you are done when nothing in the file is red or orange. The solution is next to it. The playground keeps its "Can I Trust This Proof?" button greyed out for a file loaded this way until you edit the text.
 
+## How it was made
+
+The scripts and proofs were drafted with AI (Claude) and reviewed by Jannes Stubbemann. The presenter in the videos is an AI avatar of Jannes. Every proof was checked by Lean.
+
 ## The course
 
 ### Module 0: Getting started
