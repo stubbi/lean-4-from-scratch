@@ -1746,6 +1746,10 @@
     ]
    ],
    "why": "exercise: only sorry warnings until it is done"
+  },
+  "shirts/primes.lean": {
+   "sha": "edbce395f8d8bfaa",
+   "messages": []
   }
  }
 }
